@@ -1,6 +1,6 @@
 cask "denko" do
-  version "1.2.0"
-  sha256 "c561dc414e6dd4d5f5a3a45f88662c8d2b0be29045c01569b7b659e0aeb54047"
+  version "1.3.0"
+  sha256 "1501a41bd8c95127ef95aec02dba8e5ad78fffccff2882413d18d47d05b333ed"
 
   url "https://github.com/oriharu-heaven/Denko/releases/download/v#{version}/Denko-#{version}.dmg"
   name "Denko"
